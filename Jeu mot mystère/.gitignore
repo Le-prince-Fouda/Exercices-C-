@@ -1,0 +1,9 @@
+# CodeBlocks
+*.layout
+*.depend
+
+# Build files
+bin/
+obj/
+*.exe
+.vscode/
